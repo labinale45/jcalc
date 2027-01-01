@@ -28,20 +28,20 @@ export function FormInput({
           id={id}
           type="number"
           step="any"
-          className={`w-full rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-slate-800 placeholder-slate-400 focus:border-[#66A3FF] focus:outline-none focus:ring-1 focus:ring-[#66A3FF]  ${
+          className={`w-full rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-slate-800 placeholder-slate-600 focus:border-blue-700 focus:outline-none focus:ring-1 focus:ring-blue-700  ${
             unit ? "pr-12" : ""
           } ${className}`}
           aria-describedby={hint ? `${id}-hint` : undefined}
           {...props}
         />
         {unit && (
-          <span className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-500">
+          <span className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-600">
             {unit}
           </span>
         )}
       </div>
       {hint && (
-        <p id={`${id}-hint`} className="text-xs text-slate-500">
+        <p id={`${id}-hint`} className="text-xs text-slate-600">
           {hint}
         </p>
       )}

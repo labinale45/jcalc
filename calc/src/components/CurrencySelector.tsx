@@ -20,7 +20,7 @@ export function CurrencySelector({ id = "currency", label = "Currency", classNam
         id={id}
         value={currency}
         onChange={(e) => setCurrency(e.target.value as typeof currency)}
-        className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-slate-800 focus:border-[#66A3FF] focus:outline-none focus:ring-1 focus:ring-[#66A3FF] "
+        className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-slate-800 focus:border-blue-700 focus:outline-none focus:ring-1 focus:ring-blue-700 "
         aria-label="Select currency"
       >
         {currencies.map((c) => (

@@ -91,7 +91,7 @@ export default function ROICalculatorPage() {
             comparisons, try our{" "}
             <a
               href="/loan-calculator"
-              className="text-[#66A3FF] underline hover:text-[#5592e6]"
+              className="text-blue-700 underline hover:text-blue-900"
             >
               loan calculator
             </a>
@@ -107,14 +107,14 @@ export default function ROICalculatorPage() {
           Planning a loan? Use our{" "}
           <a
             href="/loan-calculator"
-            className="text-[#66A3FF] underline hover:text-[#5592e6]"
+            className="text-blue-700 underline hover:text-blue-900"
           >
             loan calculator
           </a>{" "}
           to estimate monthly payments. For percentage calculations, use our{" "}
           <a
             href="/percentage-calculator"
-            className="text-[#66A3FF] underline hover:text-[#5592e6]"
+            className="text-blue-700 underline hover:text-blue-900"
           >
             percentage calculator
           </a>

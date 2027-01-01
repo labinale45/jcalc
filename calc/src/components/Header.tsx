@@ -103,7 +103,7 @@ export function Header() {
                           href={link.href}
                           role="menuitem"
                           aria-current={active ? "page" : undefined}
-                          className={`block px-3 py-2 text-sm focus-visible:outline-none focus-visible:bg-[#66A3FF]/15 focus-visible:underline focus-visible:decoration-2 focus-visible:underline-offset-2 ${
+                          className={`block px-3 py-2 text-sm focus-visible:outline-none focus-visible:bg-blue-700/15 focus-visible:underline focus-visible:decoration-2 focus-visible:underline-offset-2 ${
                             active
                               ? "bg-blue-50 font-medium text-blue-700 underline decoration-2 underline-offset-2"
                               : "text-slate-700 hover:bg-slate-50"
@@ -111,7 +111,7 @@ export function Header() {
                         >
                           <span className="block">{link.label}</span>
                           {link.description && (
-                            <span className="mt-0.5 block text-xs font-normal text-slate-500">
+                            <span className="mt-0.5 block text-xs font-normal text-slate-600">
                               {link.description}
                             </span>
                           )}

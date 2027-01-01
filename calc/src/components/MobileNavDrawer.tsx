@@ -65,9 +65,9 @@ export function MobileNavDrawer({ open, onClose, pathname }: MobileNavDrawerProp
             href="/"
             onClick={onClose}
             aria-current={pathname === "/" ? "page" : undefined}
-            className={`mb-4 block rounded-lg px-3 py-2.5 text-base font-medium focus-visible:outline-none focus-visible:bg-[#66A3FF]/10 focus-visible:underline focus-visible:decoration-2 focus-visible:underline-offset-2 ${
+            className={`mb-4 block rounded-lg px-3 py-2.5 text-base font-medium focus-visible:outline-none focus-visible:bg-blue-700/10 focus-visible:underline focus-visible:decoration-2 focus-visible:underline-offset-2 ${
               pathname === "/"
-                ? "bg-[#66A3FF]/15 font-semibold text-[#5592e6] underline decoration-2 underline-offset-2"
+                ? "bg-blue-700/15 font-semibold text-blue-800 underline decoration-2 underline-offset-2"
                 : "text-slate-800 hover:bg-slate-50"
             }`}
           >
@@ -80,7 +80,7 @@ export function MobileNavDrawer({ open, onClose, pathname }: MobileNavDrawerProp
             <div key={group.id} className="mb-5">
               <p
                 className={`mb-2 px-3 text-xs font-semibold uppercase tracking-wide ${
-                  groupHasActive ? "text-[#5592e6]" : "text-slate-500"
+                  groupHasActive ? "text-blue-800" : "text-slate-600"
                 }`}
               >
                 {group.title}
@@ -94,15 +94,15 @@ export function MobileNavDrawer({ open, onClose, pathname }: MobileNavDrawerProp
                         href={link.href}
                         onClick={onClose}
                         aria-current={active ? "page" : undefined}
-                        className={`block rounded-lg px-3 py-2.5 text-sm focus-visible:outline-none focus-visible:bg-[#66A3FF]/10 focus-visible:underline focus-visible:decoration-2 focus-visible:underline-offset-2 ${
+                        className={`block rounded-lg px-3 py-2.5 text-sm focus-visible:outline-none focus-visible:bg-blue-700/10 focus-visible:underline focus-visible:decoration-2 focus-visible:underline-offset-2 ${
                           active
-                            ? "bg-[#66A3FF]/15 font-semibold text-[#5592e6] underline decoration-2 underline-offset-2"
+                            ? "bg-blue-700/15 font-semibold text-blue-800 underline decoration-2 underline-offset-2"
                             : "text-slate-700 hover:bg-slate-50"
                         }`}
                       >
                         <span className="block">{link.label}</span>
                         {link.description && (
-                          <span className="mt-0.5 block text-xs font-normal text-slate-500">{link.description}</span>
+                          <span className="mt-0.5 block text-xs font-normal text-slate-600">{link.description}</span>
                         )}
                       </Link>
                     </li>
@@ -113,7 +113,7 @@ export function MobileNavDrawer({ open, onClose, pathname }: MobileNavDrawerProp
             );
           })}
 
-          <div className="mb-2 px-3 pt-2 text-xs font-semibold uppercase tracking-wide text-slate-500">
+          <div className="mb-2 px-3 pt-2 text-xs font-semibold uppercase tracking-wide text-slate-600">
             Site
           </div>
           <ul className="space-y-0.5">
@@ -125,9 +125,9 @@ export function MobileNavDrawer({ open, onClose, pathname }: MobileNavDrawerProp
                     href={link.href}
                     onClick={onClose}
                     aria-current={active ? "page" : undefined}
-                    className={`block rounded-lg px-3 py-2.5 text-sm focus-visible:outline-none focus-visible:bg-[#66A3FF]/10 focus-visible:underline focus-visible:decoration-2 focus-visible:underline-offset-2 ${
+                    className={`block rounded-lg px-3 py-2.5 text-sm focus-visible:outline-none focus-visible:bg-blue-700/10 focus-visible:underline focus-visible:decoration-2 focus-visible:underline-offset-2 ${
                       active
-                        ? "bg-[#66A3FF]/15 font-semibold text-[#5592e6] underline decoration-2 underline-offset-2"
+                        ? "bg-blue-700/15 font-semibold text-blue-800 underline decoration-2 underline-offset-2"
                         : "text-slate-700 hover:bg-slate-50"
                     }`}
                   >
