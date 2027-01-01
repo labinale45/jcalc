@@ -64,7 +64,7 @@ export default function TermsPage() {
           <p>
             The Site may show third-party advertisements (for example through Google
             AdSense). Advertisers may use cookies or similar technologies; see our{" "}
-            <a href="/privacy-policy" className="text-[#66A3FF] underline hover:text-[#5592e6]">
+            <a href="/privacy-policy" className="text-blue-700 underline hover:text-blue-900">
               Privacy Policy
             </a>
             . JCalc does not control the content of third-party ads and is not responsible
@@ -100,7 +100,7 @@ export default function TermsPage() {
           <h2 className="text-xl font-semibold text-slate-800">Contact</h2>
           <p>
             Questions about these Terms? Please{" "}
-            <Link href="/contact" className="text-[#66A3FF] hover:text-[#5592e6] underline">
+            <Link href="/contact" className="text-blue-700 hover:text-blue-900 underline">
               contact us
             </Link>
             .
@@ -109,7 +109,7 @@ export default function TermsPage() {
       </div>
 
       <p className="mt-8">
-        <Link href="/" className="text-[#66A3FF] hover:text-[#5592e6] underline">
+        <Link href="/" className="text-blue-700 hover:text-blue-900 underline">
           ← Back to Home
         </Link>
       </p>

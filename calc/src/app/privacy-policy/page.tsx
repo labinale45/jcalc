@@ -62,7 +62,7 @@ export default function PrivacyPolicyPage() {
             Google describes how it uses data in ads and on partner sites in its{" "}
             <a
               href="https://policies.google.com/technologies/ads"
-              className="text-[#66A3FF] underline hover:text-[#5592e6]"
+              className="text-blue-700 underline hover:text-blue-900"
               rel="noopener noreferrer"
               target="_blank"
             >
@@ -71,7 +71,7 @@ export default function PrivacyPolicyPage() {
             and{" "}
             <a
               href="https://policies.google.com/privacy"
-              className="text-[#66A3FF] underline hover:text-[#5592e6]"
+              className="text-blue-700 underline hover:text-blue-900"
               rel="noopener noreferrer"
               target="_blank"
             >
@@ -80,7 +80,7 @@ export default function PrivacyPolicyPage() {
             . You can manage ad personalization through{" "}
             <a
               href="https://www.google.com/settings/ads"
-              className="text-[#66A3FF] underline hover:text-[#5592e6]"
+              className="text-blue-700 underline hover:text-blue-900"
               rel="noopener noreferrer"
               target="_blank"
             >
@@ -126,7 +126,7 @@ export default function PrivacyPolicyPage() {
           <h2 className="text-xl font-semibold text-slate-800">Contact Us</h2>
           <p>
             If you have questions about this Privacy Policy, please{" "}
-            <Link href="/contact" className="text-[#66A3FF] hover:text-[#5592e6] underline">
+            <Link href="/contact" className="text-blue-700 hover:text-blue-900 underline">
               contact us
             </Link>
             .
@@ -135,7 +135,7 @@ export default function PrivacyPolicyPage() {
       </div>
 
       <p className="mt-8">
-        <Link href="/" className="text-[#66A3FF] hover:text-[#5592e6] underline">
+        <Link href="/" className="text-blue-700 hover:text-blue-900 underline">
           ← Back to Home
         </Link>
       </p>

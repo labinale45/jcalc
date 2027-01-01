@@ -34,7 +34,7 @@ export function InternalLinks({ currentTool }: InternalLinksProps) {
             >
               {calc.name}
             </Link>
-            <span className="ml-1 text-slate-500">— {calc.description}</span>
+            <span className="ml-1 text-slate-600">— {calc.description}</span>
           </li>
         ))}
       </ul>

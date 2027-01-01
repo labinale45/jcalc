@@ -16,22 +16,35 @@ export default function ContactPage() {
 
       <div className="space-y-6 text-slate-600">
         <p>
-          We&apos;d love to hear from you. Whether you have a question, feedback, or a
-          suggestion for a new calculator, please reach out.
+          Questions, feedback, corrections, and suggestions for new calculators are all
+          welcome. Email is the way to reach JCalc — there is no contact form and no
+          account is needed.
         </p>
 
         <section className="rounded-lg border border-slate-200 bg-white p-6">
-          <h2 className="mb-2 text-lg font-semibold text-slate-800">How to Reach Us</h2>
+          <h2 className="mb-2 text-lg font-semibold text-slate-800">Email JCalc</h2>
           <p>
             Send your message to:{" "}
             <a
               href="mailto:alejunov9@gmail.com"
-              className="text-[#66A3FF] hover:text-[#5592e6] underline"
+              className="font-semibold text-blue-700 hover:text-blue-900 underline"
             >
               alejunov9@gmail.com
             </a>
           </p>
-          <p className="mt-2 text-sm text-slate-500">
+          <p className="mt-4">
+            <a
+              href="mailto:alejunov9@gmail.com?subject=JCalc%20feedback"
+              className="inline-block rounded-xl bg-blue-700 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-800"
+            >
+              Email alejunov9@gmail.com
+            </a>
+          </p>
+          <p className="mt-3 text-sm text-slate-600">
+            A clear subject line helps: for example, &ldquo;JCalc feedback — Loan
+            Calculator&rdquo; or &ldquo;Correction — Percentage Calculator&rdquo;.
+          </p>
+          <p className="mt-2 text-sm text-slate-600">
             We typically respond within 2–3 business days.
           </p>
         </section>
@@ -41,7 +54,8 @@ export default function ContactPage() {
           <ul className="list-disc pl-6 space-y-1">
             <li>Your name or a nickname</li>
             <li>Clear description of your question or feedback</li>
-            <li>Relevant calculator or page URL if applicable</li>
+            <li>The calculator or page URL it is about, if applicable</li>
+            <li>For a result you think is wrong: the numbers you entered and the answer you expected, so it can be reproduced and checked</li>
           </ul>
         </section>
 
@@ -51,7 +65,7 @@ export default function ContactPage() {
       </div>
 
       <p className="mt-8">
-        <Link href="/" className="text-[#66A3FF] hover:text-[#5592e6] underline">
+        <Link href="/" className="text-blue-700 hover:text-blue-900 underline">
           ← Back to Home
         </Link>
       </p>

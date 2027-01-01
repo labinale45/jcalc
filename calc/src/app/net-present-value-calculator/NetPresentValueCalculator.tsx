@@ -25,7 +25,7 @@ export function NetPresentValueCalculator() {
         <div className="mb-6 flex flex-wrap items-start justify-between gap-3">
           <div>
             <h2 id="npv-input-heading" className="text-lg font-semibold text-slate-900">Project assumptions</h2>
-            <p className="mt-1 text-sm text-slate-500">Change any value to update your estimate.</p>
+            <p className="mt-1 text-sm text-slate-600">Change any value to update your estimate.</p>
           </div>
           <CurrencySelector className="w-full sm:w-56" />
         </div>
@@ -35,7 +35,7 @@ export function NetPresentValueCalculator() {
           <div className="space-y-1">
             <label htmlFor="future-cash-flows" className="block text-sm font-medium text-slate-700">Future cash flows</label>
             <textarea id="future-cash-flows" rows={3} value={cashFlows} onChange={(event) => setCashFlows(event.target.value)} aria-describedby="cash-flows-hint" className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-800 focus:border-blue-600 focus:outline-none focus:ring-4 focus:ring-blue-600/10" />
-            <p id="cash-flows-hint" className="text-xs text-slate-500">Enter one amount per period, separated by commas. Example: 6000, 7000, 8000.</p>
+            <p id="cash-flows-hint" className="text-xs text-slate-600">Enter one amount per period, separated by commas. Example: 6000, 7000, 8000.</p>
           </div>
         </div>
       </section>

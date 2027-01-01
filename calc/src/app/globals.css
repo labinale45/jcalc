@@ -7,7 +7,7 @@
   --primary-hover: #004eeb;
   --secondary: #10a979;
   --secondary-hover: #07895f;
-  --muted: #64748b;
+  --muted: #475569;
   --muted-bg: #f1f5f9;
   --border: #e4e9f1;
 }
@@ -35,7 +35,7 @@ body {
 a, button, input, select, summary { -webkit-tap-highlight-color: transparent; }
 a { transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease, transform 160ms ease; }
 button, input, select { font: inherit; }
-:focus-visible { outline: 3px solid #93c5fd; outline-offset: 3px; }
+:focus-visible { outline: 3px solid #155eef; outline-offset: 3px; }
 
 /* Consistent, calmer surfaces across every calculator and information page. */
 main article {

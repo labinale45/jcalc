@@ -89,7 +89,7 @@ export default function PercentageCalculatorPage() {
             for your own numbers. For investment returns, try our{" "}
             <a
               href="/roi-calculator"
-              className="text-[#66A3FF] underline hover:text-[#5592e6]"
+              className="text-blue-700 underline hover:text-blue-900"
             >
               ROI calculator
             </a>
@@ -105,14 +105,14 @@ export default function PercentageCalculatorPage() {
           Measuring investment returns? Use our{" "}
           <a
             href="/roi-calculator"
-            className="text-[#66A3FF] underline hover:text-[#5592e6]"
+            className="text-blue-700 underline hover:text-blue-900"
           >
             ROI calculator
           </a>
           . Planning a loan? Try our{" "}
           <a
             href="/loan-calculator"
-            className="text-[#66A3FF] underline hover:text-[#5592e6]"
+            className="text-blue-700 underline hover:text-blue-900"
           >
             loan calculator
           </a>

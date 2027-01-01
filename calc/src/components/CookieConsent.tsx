@@ -38,7 +38,7 @@ export function CookieConsent() {
         <p id="cookie-consent-title" className="text-sm text-slate-700">
           We use cookies and similar technologies for analytics and, where enabled, advertising. You can
           change your browser settings at any time. See our{" "}
-          <Link href="/privacy-policy" className="text-[#66A3FF] underline hover:text-[#5592e6]">
+          <Link href="/privacy-policy" className="text-blue-700 underline hover:text-blue-900">
             Privacy Policy
           </Link>{" "}
           for details.
@@ -46,7 +46,7 @@ export function CookieConsent() {
         <button
           type="button"
           onClick={dismiss}
-          className="shrink-0 rounded-lg bg-[#66A3FF] px-4 py-2 text-sm font-medium text-white hover:bg-[#5592e6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#66A3FF]"
+          className="shrink-0 rounded-lg bg-blue-700 px-4 py-2 text-sm font-medium text-white hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
         >
           OK
         </button>

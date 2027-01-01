@@ -102,7 +102,7 @@ export default function LoanCalculatorPage() {
           Need to measure investment performance? Try our{" "}
           <a
             href="/roi-calculator"
-            className="text-[#66A3FF] underline hover:text-[#5592e6]"
+            className="text-blue-700 underline hover:text-blue-900"
           >
             ROI calculator
           </a>{" "}
@@ -110,7 +110,7 @@ export default function LoanCalculatorPage() {
           our{" "}
           <a
             href="/percentage-calculator"
-            className="text-[#66A3FF] underline hover:text-[#5592e6]"
+            className="text-blue-700 underline hover:text-blue-900"
           >
             percentage calculator
           </a>

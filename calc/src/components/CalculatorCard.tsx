@@ -23,7 +23,7 @@ export function CalculatorCard({
         {icon}
       </span>
       <h3 className="mb-2 flex items-center justify-between gap-2 font-semibold text-slate-900">
-        {title}<span className="text-slate-400 transition-transform group-hover:translate-x-1 group-hover:text-blue-700" aria-hidden="true">→</span>
+        {title}<span className="text-slate-600 transition-transform group-hover:translate-x-1 group-hover:text-blue-700" aria-hidden="true">→</span>
       </h3>
       <p className="text-sm text-slate-600">
         {description}
